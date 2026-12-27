@@ -3,3 +3,4 @@ Sprite sheets for [The Last Verse](https://github.com/freak618/the-last-verse). 
 
 - `sheets/<id>-<hash>.webp`: one sheet per fighter. The hash changes when the art changes, so old copies never get stuck in anyone's browser.
 - When this repo reaches about 900 MB, new fighters go into `the-last-verse-fighters-3` and get listed in `FIGHTER_REPOS` in the game's index.html.
+- `xart/<id>-<hash>.webp`: the 31 extra poses for each fighter, used by the new moves.
